@@ -10,7 +10,7 @@ My take on [Advent of Code](https://adventofcode.com/) using JS
 
 [2025](2025/README.md): ![](https://geps.dev/progress/21) 5/24 ⭐
 
-[2026](2026/README.md): ![](https://geps.dev/progress/12) 3/24 ⭐
+[2026](2026/README.md): ![](https://geps.dev/progress/17) 4/24 ⭐
 
 ## Run
 
