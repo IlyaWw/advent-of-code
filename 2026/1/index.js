@@ -5,8 +5,6 @@ const input = fs
   .toString()
   .split('\n');
 
-/********** Day one part one **********/
-
 const idObj = input.reduce((acc, cur) => {
   if (acc.hasOwnProperty(cur)) {
     acc[cur]++;
@@ -16,9 +14,20 @@ const idObj = input.reduce((acc, cur) => {
   return acc;
 }, {});
 
-const result = Object.keys(idObj)
-  .sort((a, b) => idObj[b] - idObj[a])
-  .slice(0, 3)
-  .reduce((acc, cur) => acc * Number(cur), 1);
+const getResult = (sortCb) =>
+  Object.keys(idObj)
+    .sort(sortCb)
+    .slice(0, 3)
+    .reduce((acc, cur) => acc * Number(cur), 1);
 
-console.log('input', result);
+/********** Day one part one **********/
+
+const sorDesc = (a, b) => idObj[b] - idObj[a];
+
+console.log(getResult(sorDesc));
+
+/********** Day one part two **********/
+
+const sortAsc = (a, b) => idObj[a] - idObj[b];
+
+console.log(getResult(sortAsc));
